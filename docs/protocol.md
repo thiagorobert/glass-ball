@@ -1,8 +1,8 @@
 # How the ball talks
 
 **Where this comes from.** The maker publishes no description. These are notes from reading the maker's Android app (iHanfo 1.0.1), made for one purpose: that one's own ball can
-be used from other computers too. They are in our own words; nothing of the app is in this repo, neither code nor text nor pictures. Afterwards everything this
-tool uses was tried on a real ball. That was **one ball with one version of its software**; another may differ.
+be used from other computers too. They are in our own words; nothing of the app is in this repo, neither code nor text nor pictures. Afterwards nearly everything
+this tool uses was tried on a real ball; the marks below say what wasn't. That was **one ball with one version of its software**; another may differ.
 
 Every statement has a mark:
 
