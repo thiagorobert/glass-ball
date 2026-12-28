@@ -74,8 +74,10 @@ Also: `clock`, `face`, `bright + | -`, `volume + | -`, `mode loop | switch`; `ba
 - Stream live pictures, list what is on the ball, or copy anything back from it. The ball has no way for that.
 - Work while the ball's Wi-Fi is off. After less than a minute of silence it goes off, and only the switch on the ball brings it back.
 - Hide the battery sign while the cable is in: then it is white.
-- Promise anything about your ball. All this was learned on **one ball with one version of its software**. This public version was tested against a pretend ball
-  (`python3 -m unittest discover tests`, no ball needed); the private one it was made from runs on the real one.
+- Promise anything about your ball. All this was learned on **one ball with one version of its software**. The tests talk to a pretend ball
+  (`python3 -m unittest discover tests`, no ball needed). On the real one this public version has had one run of a minute and a half, through a second computer (`--via`):
+  `status`, `mood`, `show` with a picture, `list`, `delete` and `live`. The ball accepted everything, and each of the six changes by `live` took 1.0 to 1.2 seconds.
+  Not tried there yet: a direct connection, clips with `show`, `clock`, `face`, `bright`, `volume` and `mode`. The private program it was made from runs on the real one.
 
 Written with Claude (Anthropic's AI), which did most of the typing. **Not made, supported or approved by the maker of the ball or of iHanfo; use it at your own risk.** The names belong to their owners.
 MIT license, see [LICENSE](LICENSE).
