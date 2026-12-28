@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [{"hooks": [{"type": "command", "command": "ball mood thinking --tell || true"}]}],
+    "PreToolUse": [{"hooks": [{"type": "command", "command": "ball mood working --tell || true"}]}],
+    "PostToolUse": [{"hooks": [{"type": "command", "command": "ball mood working --tell || true"}]}],
+    "Notification": [{"matcher": "permission_prompt", "hooks": [{"type": "command", "command": "ball mood question --tell || true"}]}],
+    "Stop": [{"hooks": [{"type": "command", "command": "ball mood done --for 30 --tell || true"}]}],
+    "SessionEnd": [{"hooks": [{"type": "command", "command": "ball mood idle --tell || true"}]}]
+  }
+}

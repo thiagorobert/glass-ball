@@ -1,0 +1,18 @@
+# Keeps `ball live` running. `ball` must be in ~/.local/bin (see the README). Then:
+#   cp examples/glass-ball.service ~/.config/systemd/user/
+#   systemctl --user daemon-reload && systemctl --user enable --now glass-ball
+#   journalctl --user -u glass-ball -f        shows each change
+[Unit]
+Description=Stays with the glass ball and shows its moods
+StartLimitIntervalSec=0
+
+[Service]
+ExecStart=%h/.local/bin/ball live
+# the computer that is in the ball's Wi-Fi, if it is another one:
+#Environment=BALL_VIA=NAME
+Restart=always
+RestartSec=5
+TimeoutStopSec=30
+
+[Install]
+WantedBy=default.target
